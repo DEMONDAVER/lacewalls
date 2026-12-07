@@ -1,13 +1,16 @@
 const field = id => document.getElementById(id);
 const finish = field('finish'), family = field('family'), model = field('model');
 const names = Object.fromEntries([...finish.options].map(o => [o.value, o.text]));
-const bySku = new Map(cabinets.map(c => [c.sku, c]));
+const byFinish = new Map([...finish.options].map(({value}) => [
+  value, new Map(cabinets.filter(c => c.styles.includes(value)).map(c => [c.sku, c]))
+]));
+const catalogFor = code => byFinish.get(code);
 const key = 'lacewalls-kitchen-list-v1';
 let lines = [];
 try {
   const saved = JSON.parse(localStorage.getItem(key));
   if (saved) {
-    lines = saved.lines.filter(l => bySku.get(l.sku)?.styles.includes(l.code) && Number.isInteger(l.qty) && l.qty > 0 && l.qty <= 999);
+    lines = saved.lines.filter(l => catalogFor(l.code)?.has(l.sku) && Number.isInteger(l.qty) && l.qty > 0 && l.qty <= 999);
     field('notes').value = saved.notes || '';
   }
 } catch {}
@@ -15,18 +18,18 @@ function save() {
   try { localStorage.setItem(key, JSON.stringify({lines, notes:field('notes').value})); } catch {}
 }
 function renderModels() {
-  const matches = cabinets.filter(c => c.styles.includes(finish.value) && c.group === family.value);
-  model.replaceChildren(...matches.map(c => new Option(c.sku + ' · ' + c.size, c.sku)));
+  const matches = [...catalogFor(finish.value).values()].filter(c => c.category === family.value);
+  model.replaceChildren(...matches.map(c => new Option(c.sku + ' · ' + c.size + ' · ' + c.group, c.sku)));
 }
 function renderFamilies() {
-  const groups = new Set(cabinets.filter(c => c.styles.includes(finish.value)).map(c => c.group));
-  family.replaceChildren(...[...groups].map(g => new Option(g,g)));
+  const groups = new Set([...catalogFor(finish.value).values()].map(c => c.category));
+  family.replaceChildren(...[...groups].map(g => new Option(g, g)));
   field('sample').src = 'images/doors/' + finish.value + '.webp';
   field('sample').alt = names[finish.value] + ' door sample';
   renderModels();
 }
 function describe(l) {
-  const c = bySku.get(l.sku);
+  const c = catalogFor(l.code).get(l.sku);
   return l.qty + ' × ' + names[l.code] + ' (' + l.code + ') | ' + c.sku + ' | ' + c.group + ' | ' + c.size + ' in.';
 }
 function draw() {
@@ -65,7 +68,7 @@ field('picker').onsubmit = e => {
   save(); draw(); field('status').textContent = model.value + ' added to your list.';
 };
 function listText() {
-  return ['Lace Walls by David | Cabinet quote request','Dimensions in inches: width × height × depth','',...lines.map(describe),'',field('notes').value].join('\n');
+  return ['Lace Walls by David | Cabinet quote request','Catalog dimensions in inches (width × height × depth where available)','',...lines.map(describe),'',field('notes').value].join('\n');
 }
 field('email').onclick = () => {
   const url = 'mailto:Lacewallsbydavid@gmail.com?subject=Kitchen%20cabinet%20quote%20request&body=' + encodeURIComponent(listText());

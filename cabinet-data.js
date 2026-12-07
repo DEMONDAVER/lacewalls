@@ -1,2412 +1,355 @@
 const cabinets = [
- {
-  "sku": "B09",
-  "group": "Base cabinet - 1 drawer, 1 door, 1 shelf",
-  "size": "9 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "B12",
-  "group": "Base cabinet - 1 drawer, 1 door, 1 shelf",
-  "size": "12 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "B15",
-  "group": "Base cabinet - 1 drawer, 1 door, 1 shelf",
-  "size": "15 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "B18",
-  "group": "Base cabinet - 1 drawer, 1 door, 1 shelf",
-  "size": "18 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "B21",
-  "group": "Base cabinet - 1 drawer, 1 door, 1 shelf",
-  "size": "21 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "B24",
-  "group": "Base cabinet - 1 drawer, 2 door, 1 shelf",
-  "size": "24 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "B27",
-  "group": "Base cabinet - 1 drawer, 2 door, 1 shelf",
-  "size": "27 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "B30",
-  "group": "Base cabinet - 1 drawer, 2 door, 1 shelf",
-  "size": "30 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "B33",
-  "group": "Base cabinet - 2 drawer, 2 door, 1 shelf",
-  "size": "33 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "B36",
-  "group": "Base cabinet - 2 drawer, 2 door, 1 shelf",
-  "size": "36 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "B42",
-  "group": "Base cabinet - 2 drawer, 2 door, 1 shelf",
-  "size": "42 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "B15FD",
-  "group": "Full door base cabinet - 1 door, 1 shelf",
-  "size": "15 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "TS"
-  ]
- },
- {
-  "sku": "B18FD",
-  "group": "Full door base cabinet - 1 door, 1 shelf",
-  "size": "18 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "TS"
-  ]
- },
- {
-  "sku": "B24FD",
-  "group": "Full door base cabinet - 2 door, 1 shelf",
-  "size": "24 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "TS"
-  ]
- },
- {
-  "sku": "B30FD",
-  "group": "Full door base cabinet - 2 door, 1 shelf",
-  "size": "30 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "TS"
-  ]
- },
- {
-  "sku": "B36FD",
-  "group": "Full door base cabinet - 2 door, 1 shelf",
-  "size": "36 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "TS"
-  ]
- },
- {
-  "sku": "DB30-2",
-  "group": "Base 2 drawer",
-  "size": "30 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "DB12-3",
-  "group": "Base 3 drawer",
-  "size": "12 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "DB15-3",
-  "group": "Base 3 drawer",
-  "size": "15 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "DB18-3",
-  "group": "Base 3 drawer",
-  "size": "18 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "DB21-3",
-  "group": "Base 3 drawer",
-  "size": "21 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "DB24-3",
-  "group": "Base 3 drawer",
-  "size": "24 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "DB30-3",
-  "group": "Base 3 drawer",
-  "size": "30 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "DB36-3",
-  "group": "Base 3 drawer",
-  "size": "36 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "SB24",
-  "group": "Sink base cabinet - dummy drawer face, 2 doors",
-  "size": "24 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "SB27",
-  "group": "Sink base cabinet - dummy drawer face, 2 doors",
-  "size": "27 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "SB30",
-  "group": "Sink base cabinet - dummy drawer face, 2 doors",
-  "size": "30 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "SB33",
-  "group": "Sink base cabinet - 2 dummy drawer faces, 2 doors",
-  "size": "33 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "SB36",
-  "group": "Sink base cabinet - 2 dummy drawer faces, 2 doors",
-  "size": "36 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "SB42",
-  "group": "Sink base cabinet - 2 dummy drawer faces, 2 doors",
-  "size": "42 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "SB36-S",
-  "group": "Farm sink base cabinet - 2 doors",
-  "size": "36 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "BBC39",
-  "group": "Base blind corner cabinet - 1 drawer, 1 door & 1 shelf",
-  "size": "39 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "BBC42",
-  "group": "Base blind corner cabinet - 1 drawer, 1 door & 1 shelf",
-  "size": "42 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "BLS33N",
-  "group": "Lazy susan cabinet - folding doors - no tray - comes with 1 shelf",
-  "size": "33 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "BLS36N",
-  "group": "Lazy susan cabinet - folding doors - no tray - comes with 1 shelf",
-  "size": "36 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "CSB36",
-  "group": "Corner sink cabinet - 1 door 15” wide, 1 shelf",
-  "size": "36 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "BMC27",
-  "group": "Base for built-in microwave cabinet",
-  "size": "27 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "BSR06",
-  "group": "Spice pull out - 1 full height door",
-  "size": "6 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "BSR09",
-  "group": "Spice pull out - 1 full height door",
-  "size": "9 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "BSR12",
-  "group": "Spice pull out - 1 full height door",
-  "size": "12 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "BEC24",
-  "group": "Base end cabinet - 18 ⅜\" doors",
-  "size": "24 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "BES09",
-  "group": "Base open shelf",
-  "size": "9 × 34 ½ × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W0930",
-  "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves",
-  "size": "9 × 30 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W1230",
-  "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves",
-  "size": "12 × 30 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W1530",
-  "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves",
-  "size": "15 × 30 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W1830",
-  "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves",
-  "size": "18 × 30 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W2130",
-  "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves",
-  "size": "21 × 30 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W0936",
-  "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves",
-  "size": "9 × 36 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W1236",
-  "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves",
-  "size": "12 × 36 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W1536",
-  "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves",
-  "size": "15 × 36 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W1836",
-  "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves",
-  "size": "18 × 36 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W2136",
-  "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves",
-  "size": "21 × 36 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W0942",
-  "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves",
-  "size": "9 × 42 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W1242",
-  "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves",
-  "size": "12 × 42 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W1542",
-  "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves",
-  "size": "15 × 42 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W1842",
-  "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves",
-  "size": "18 × 42 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W2142",
-  "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves",
-  "size": "21 × 42 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W2430",
-  "group": "Wall cabinets - 2 door, 2 shelves",
-  "size": "24 × 30 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W2730",
-  "group": "Wall cabinets - 2 door, 2 shelves",
-  "size": "27 × 30 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W3030",
-  "group": "Wall cabinets - 2 door, 2 shelves",
-  "size": "30 × 30 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W3330",
-  "group": "Wall cabinets - 2 door, 2 shelves",
-  "size": "33 × 30 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W3630",
-  "group": "Wall cabinets - 2 door, 2 shelves",
-  "size": "36 × 30 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W2436",
-  "group": "Wall cabinets - 2 door, 2 shelves",
-  "size": "24 × 36 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W2736",
-  "group": "Wall cabinets - 2 door, 2 shelves",
-  "size": "27 × 36 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W3036",
-  "group": "Wall cabinets - 2 door, 2 shelves",
-  "size": "30 × 36 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W3336",
-  "group": "Wall cabinets - 2 door, 2 shelves",
-  "size": "33 × 36 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W3636",
-  "group": "Wall cabinets - 2 door, 2 shelves",
-  "size": "36 × 36 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W2442",
-  "group": "Wall cabinets - 2 door, 3 shelves",
-  "size": "24 × 42 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W2742",
-  "group": "Wall cabinets - 2 door, 3 shelves",
-  "size": "27 × 42 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W3042",
-  "group": "Wall cabinets - 2 door, 3 shelves",
-  "size": "30 × 42 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W3342",
-  "group": "Wall cabinets - 2 door, 3 shelves",
-  "size": "33 × 42 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W3642",
-  "group": "Wall cabinets - 2 door, 3 shelves",
-  "size": "36 × 42 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "WDC2412",
-  "group": "Wall diagonal corner stacker cabinet",
-  "size": "24 × 12 × 12",
-  "styles": [
-   "DS"
-  ]
- },
- {
-  "sku": "WDC2418",
-  "group": "Wall diagonal corner stacker cabinet",
-  "size": "24 × 18 × 12",
-  "styles": [
-   "DS",
-   "SO",
-   "SG"
-  ]
- },
- {
-  "sku": "WDC2430",
-  "group": "Wall diagonal corner cabinet - 1 door, 2 shelf",
-  "size": "24 × 30 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "WDC2436",
-  "group": "Wall diagonal corner cabinet - 1 door, 2 shelf",
-  "size": "24 × 36 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "WDC273615",
-  "group": "Wall diagonal corner cabinet - 1 door, 2 shelf",
-  "size": "27 × 36 × 15",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL"
-  ]
- },
- {
-  "sku": "WDC2442",
-  "group": "Wall diagonal corner cabinet - 1 door, 3 shelf",
-  "size": "24 × 42 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "WDC274215",
-  "group": "Wall diagonal corner cabinet - 1 door, 3 shelf",
-  "size": "27 × 42 × 15",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL"
-  ]
- },
- {
-  "sku": "WLS2430",
-  "group": "Easy reach corner wall cabinet - folding doors",
-  "size": "24 × 30 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL"
-  ]
- },
- {
-  "sku": "WLS2436",
-  "group": "Easy reach corner wall cabinet - folding doors",
-  "size": "24 × 36 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL"
-  ]
- },
- {
-  "sku": "WLS2442",
-  "group": "Easy reach corner wall cabinet - folding doors",
-  "size": "24 × 42 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL"
-  ]
- },
- {
-  "sku": "WEC1230",
-  "group": "Wall end cabinet 2 door, 30”- 36” with 2 shelves, 42” high with 3 shelves",
-  "size": "12 × 30 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL"
-  ]
- },
- {
-  "sku": "WEC1236",
-  "group": "Wall end cabinet 2 door, 30”- 36” with 2 shelves, 42” high with 3 shelves",
-  "size": "12 × 36 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL"
-  ]
- },
- {
-  "sku": "WEC1242",
-  "group": "Wall end cabinet 2 door, 30”- 36” with 2 shelves, 42” high with 3 shelves",
-  "size": "12 × 42 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL"
-  ]
- },
- {
-  "sku": "W1212",
-  "group": "Wall bridge (stacker) cabinets - 1 door",
-  "size": "12 × 12 × 12",
-  "styles": [
-   "DS"
-  ]
- },
- {
-  "sku": "W1512",
-  "group": "Wall bridge (stacker) cabinets - 1 door",
-  "size": "15 × 12 × 12",
-  "styles": [
-   "DS"
-  ]
- },
- {
-  "sku": "W1812",
-  "group": "Wall bridge (stacker) cabinets - 1 door",
-  "size": "18 × 12 × 12",
-  "styles": [
-   "DS"
-  ]
- },
- {
-  "sku": "W2112",
-  "group": "Wall bridge (stacker) cabinets - 1 door",
-  "size": "21 × 12 × 12",
-  "styles": [
-   "DS"
-  ]
- },
- {
-  "sku": "W1218",
-  "group": "Wall bridge (stacker) cabinets - 1 door",
-  "size": "12 × 18 × 12",
-  "styles": [
-   "DS",
-   "SO",
-   "SG"
-  ]
- },
- {
-  "sku": "W1518",
-  "group": "Wall bridge (stacker) cabinets - 1 door",
-  "size": "15 × 18 × 12",
-  "styles": [
-   "DS",
-   "SO",
-   "SG"
-  ]
- },
- {
-  "sku": "W1818",
-  "group": "Wall bridge (stacker) cabinets - 1 door",
-  "size": "18 × 18 × 12",
-  "styles": [
-   "DS",
-   "SO",
-   "SG"
-  ]
- },
- {
-  "sku": "W2118",
-  "group": "Wall bridge (stacker) cabinets - 1 door",
-  "size": "21 × 18 × 12",
-  "styles": [
-   "DS",
-   "SO",
-   "SG"
-  ]
- },
- {
-  "sku": "W2412",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "24 × 12 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W2712",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "27 × 12 × 12",
-  "styles": [
-   "DS"
-  ]
- },
- {
-  "sku": "W3012",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "30 × 12 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W3312",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "33 × 12 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W3612",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "36 × 12 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W3015",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "30 × 15 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W3315",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "33 × 15 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W3615",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "36 × 15 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W2418",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "24 × 18 × 12",
-  "styles": [
-   "DS",
-   "SO",
-   "SG"
-  ]
- },
- {
-  "sku": "W2718",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "27 × 18 × 12",
-  "styles": [
-   "DS",
-   "SO",
-   "SG"
-  ]
- },
- {
-  "sku": "W3018",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "30 × 18 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W3318",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "33 × 18 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W3618",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "36 × 18 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W3024",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "30 × 24 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W3324",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "33 × 24 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W3624",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "36 × 24 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W301224",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "30 × 12 × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W301824",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "30 × 18 × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W31.51224",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "31.5 × 12 × 24",
-  "styles": [
-   "DS"
-  ]
- },
- {
-  "sku": "W31.51824",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "31.5 × 18 × 24",
-  "styles": [
-   "DS",
-   "SO",
-   "SG"
-  ]
- },
- {
-  "sku": "W361224",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "36 × 12 × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W361524",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "36 × 15 × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL"
-  ]
- },
- {
-  "sku": "W361824",
-  "group": "Wall bridge (stacker) cabinets - 2 door",
-  "size": "36 × 18 × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W302424",
-  "group": "Wall bridge cabinets - 2 door, 1 shelf",
-  "size": "30 × 24 × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "W362424",
-  "group": "Wall bridge cabinets - 2 door, 1 shelf",
-  "size": "36 × 24 × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "WP1884",
-  "group": "Single door tall pantry -  6 shelves on 84”- 90”, 7 shelves on 96”",
-  "size": "18 × 84 × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "WP1890",
-  "group": "Single door tall pantry -  6 shelves on 84”- 90”, 7 shelves on 96”",
-  "size": "18 × 90 × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "WP1896",
-  "group": "Single door tall pantry -  6 shelves on 84”- 90”, 7 shelves on 96”",
-  "size": "18 × 96 × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "WP2484",
-  "group": "Double door tall pantry -  6 shelves on 84”- 90”, 7 shelves on 96”",
-  "size": "24 × 84 × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "WP2490",
-  "group": "Double door tall pantry -  6 shelves on 84”- 90”, 7 shelves on 96”",
-  "size": "24 × 90 × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "WP2496",
-  "group": "Double door tall pantry -  6 shelves on 84”- 90”, 7 shelves on 96”",
-  "size": "24 × 96 × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "WP3084",
-  "group": "Double door tall pantry -  6 shelves on 84”- 90”, 7 shelves on 96”",
-  "size": "30 × 84 × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "WP3090",
-  "group": "Double door tall pantry -  6 shelves on 84”- 90”, 7 shelves on 96”",
-  "size": "30 × 90 × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "WP3096",
-  "group": "Double door tall pantry -  6 shelves on 84”- 90”, 7 shelves on 96”",
-  "size": "30 × 96 × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "OC31.584",
-  "group": "Oven pantry - 3 drawer, 2 door",
-  "size": "31 ½ × 84 × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "OC31.590",
-  "group": "Oven pantry - 3 drawer, 2 door",
-  "size": "31 ½ × 90 × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "OC31.596",
-  "group": "Oven pantry - 3 drawer, 2 door",
-  "size": "31 ½ × 96 × 24",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "FA2421",
-  "group": "Vanities sink base - 1 dummy drawer face, 2 door",
-  "size": "24 × 34 ½ × 21",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "FA3021",
-  "group": "Vanities sink base - 1 dummy drawer face, 2 door",
-  "size": "30 × 34 ½ × 21",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "FA3021DR",
-  "group": "Vanities sink base - 2 drawer, 1 dummy drawer face",
-  "size": "30 × 34 ½ × 21",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "FA3021DL",
-  "group": "Vanities sink base - 2 drawer, 1 dummy drawer face",
-  "size": "30 × 34 ½ × 21",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "FA3621DL",
-  "group": "Vanities sink base - 2 door, 2 drawer, 1 dummy drawer face",
-  "size": "36 × 34 ½ × 21",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "FA4221DL",
-  "group": "Vanities sink base - 2 door, 2 drawer, 1 dummy drawer face",
-  "size": "42 × 34 ½ × 21",
-  "styles": [
-   "DS",
-   "SG"
-  ]
- },
- {
-  "sku": "FA3621DR",
-  "group": "Vanities sink base - 2 door, 2 drawer, 1 dummy drawer face",
-  "size": "36 × 34 ½ × 21",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "FA4221DR",
-  "group": "Vanities sink base - 2 door, 2 drawer, 1 dummy drawer face",
-  "size": "42 × 34 ½ × 21",
-  "styles": [
-   "DS",
-   "SG"
-  ]
- },
- {
-  "sku": "SVA12D",
-  "group": "Vanities drawer base - 3 drawer",
-  "size": "12 × 34 ½ × 21",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "SVA15D",
-  "group": "Vanities drawer base - 3 drawer",
-  "size": "15 × 34 ½ × 21",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "SVA18D",
-  "group": "Vanities drawer base - 3 drawer",
-  "size": "18 × 34 ½ × 21",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "SVA24D",
-  "group": "Vanities drawer base - 3 drawer",
-  "size": "24 × 34 ½ × 21",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "FD24",
-  "group": "Knee drawer - 1 drawer",
-  "size": "24 × 7 ½ × 21",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "FD30",
-  "group": "Knee drawer - 1 drawer",
-  "size": "30 × 7 ½ × 21",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "FA4821",
-  "group": "Vanities sink base - 2 door, 6 drawer, 1 dummy drawer face",
-  "size": "48 × 34 ½ × 21",
-  "styles": [
-   "DS",
-   "SG"
-  ]
- },
- {
-  "sku": "FA6021",
-  "group": "Vanities sink base - 2 door, 6 drawer, 1 dummy drawer face",
-  "size": "60 × 34 ½ × 21",
-  "styles": [
-   "DS",
-   "SG"
-  ]
- },
- {
-  "sku": "FA6021D",
-  "group": "Vanities sink base - 4 door, 3 drawer, 2 dummy drawer face",
-  "size": "60 × 34 ½ × 21",
-  "styles": [
-   "DS",
-   "SG"
-  ]
- },
- {
-  "sku": "WR3015",
-  "group": "Wall wine rack",
-  "size": "30 × 15 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "WR3615",
-  "group": "Wall wine rack",
-  "size": "36 × 15 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "SGH3012",
-  "group": "Wall glass rack",
-  "size": "30 × 3 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "SGH3612",
-  "group": "Wall glass rack",
-  "size": "36 × 3 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "WES0930",
-  "group": "Wall end open shelf",
-  "size": "9 × 30 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "WES0936",
-  "group": "Wall end open shelf",
-  "size": "9 × 36 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- },
- {
-  "sku": "WES0942",
-  "group": "Wall end open shelf",
-  "size": "9 × 42 × 12",
-  "styles": [
-   "DS",
-   "ES",
-   "SO",
-   "SG",
-   "SM",
-   "AB",
-   "CT",
-   "PE",
-   "AL",
-   "TS"
-  ]
- }
+  {"sku": "B09", "category": "Base cabinets", "group": "Base cabinet - 1 drawer, 1 door, 1 shelf", "size": "9 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "B12", "category": "Base cabinets", "group": "Base cabinet - 1 drawer, 1 door, 1 shelf", "size": "12 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "B15", "category": "Base cabinets", "group": "Base cabinet - 1 drawer, 1 door, 1 shelf", "size": "15 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "B18", "category": "Base cabinets", "group": "Base cabinet - 1 drawer, 1 door, 1 shelf", "size": "18 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "B21", "category": "Base cabinets", "group": "Base cabinet - 1 drawer, 1 door, 1 shelf", "size": "21 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "B24", "category": "Base cabinets", "group": "Base cabinet - 1 drawer, 2 door, 1 shelf", "size": "24 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "B27", "category": "Base cabinets", "group": "Base cabinet - 1 drawer, 2 door, 1 shelf", "size": "27 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "B30", "category": "Base cabinets", "group": "Base cabinet - 1 drawer, 2 door, 1 shelf", "size": "30 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "B33", "category": "Base cabinets", "group": "Base cabinet - 2 drawer, 2 door, 1 shelf", "size": "33 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "B36", "category": "Base cabinets", "group": "Base cabinet - 2 drawer, 2 door, 1 shelf", "size": "36 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "B42", "category": "Base cabinets", "group": "Base cabinet - 2 drawer, 2 door, 1 shelf", "size": "42 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "B15FD", "category": "Base cabinets", "group": "Full door base cabinet - 1 door, 1 shelf", "size": "15 × 34 ½ × 24", "styles": ["DS", "TS"]},
+  {"sku": "B18FD", "category": "Base cabinets", "group": "Full door base cabinet - 1 door, 1 shelf", "size": "18 × 34 ½ × 24", "styles": ["DS", "TS"]},
+  {"sku": "B24FD", "category": "Base cabinets", "group": "Full door base cabinet - 2 door, 1 shelf", "size": "24 × 34 ½ × 24", "styles": ["DS", "TS"]},
+  {"sku": "B30FD", "category": "Base cabinets", "group": "Full door base cabinet - 2 door, 1 shelf", "size": "30 × 34 ½ × 24", "styles": ["DS", "TS"]},
+  {"sku": "B36FD", "category": "Base cabinets", "group": "Full door base cabinet - 2 door, 1 shelf", "size": "36 × 34 ½ × 24", "styles": ["DS", "TS"]},
+  {"sku": "DB30-2", "category": "Base cabinets", "group": "Base 2 drawer", "size": "30 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "DB12-3", "category": "Base cabinets", "group": "Base 3 drawer", "size": "12 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "DB15-3", "category": "Base cabinets", "group": "Base 3 drawer", "size": "15 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "DB18-3", "category": "Base cabinets", "group": "Base 3 drawer", "size": "18 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "DB21-3", "category": "Base cabinets", "group": "Base 3 drawer", "size": "21 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "DB24-3", "category": "Base cabinets", "group": "Base 3 drawer", "size": "24 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "DB30-3", "category": "Base cabinets", "group": "Base 3 drawer", "size": "30 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "DB36-3", "category": "Base cabinets", "group": "Base 3 drawer", "size": "36 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "SB24", "category": "Base cabinets", "group": "Sink base cabinet - dummy drawer face, 2 doors", "size": "24 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "SB27", "category": "Base cabinets", "group": "Sink base cabinet - dummy drawer face, 2 doors", "size": "27 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "SB30", "category": "Base cabinets", "group": "Sink base cabinet - dummy drawer face, 2 doors", "size": "30 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "SB33", "category": "Base cabinets", "group": "Sink base cabinet - 2 dummy drawer faces, 2 doors", "size": "33 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "SB36", "category": "Base cabinets", "group": "Sink base cabinet - 2 dummy drawer faces, 2 doors", "size": "36 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "SB42", "category": "Base cabinets", "group": "Sink base cabinet - 2 dummy drawer faces, 2 doors", "size": "42 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "SB36-S", "category": "Base cabinets", "group": "Farm sink base cabinet - 2 doors", "size": "36 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "BBC39", "category": "Base cabinets", "group": "Base blind corner cabinet - 1 drawer, 1 door & 1 shelf", "size": "39 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "BBC42", "category": "Base cabinets", "group": "Base blind corner cabinet - 1 drawer, 1 door & 1 shelf", "size": "42 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "BLS33N", "category": "Base cabinets", "group": "Lazy susan cabinet - folding doors - no tray - comes with 1 shelf", "size": "33 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "BLS36N", "category": "Base cabinets", "group": "Lazy susan cabinet - folding doors - no tray - comes with 1 shelf", "size": "36 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "CSB36", "category": "Base cabinets", "group": "Corner sink cabinet - 1 door 15” wide, 1 shelf", "size": "36 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "BMC27", "category": "Base cabinets", "group": "Base for built-in microwave cabinet", "size": "27 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "BSR06", "category": "Base cabinets", "group": "Spice pull out - 1 full height door", "size": "6 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "BSR09", "category": "Base cabinets", "group": "Spice pull out - 1 full height door", "size": "9 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "BSR12", "category": "Base cabinets", "group": "Spice pull out - 1 full height door", "size": "12 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "BEC24", "category": "Base cabinets", "group": "Base end cabinet - 18 ⅜\" doors", "size": "24 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "BES09", "category": "Base cabinets", "group": "Base open shelf", "size": "9 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W0930", "category": "Wall cabinets", "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves", "size": "9 × 30 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W1230", "category": "Wall cabinets", "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves", "size": "12 × 30 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W1530", "category": "Wall cabinets", "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves", "size": "15 × 30 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W1830", "category": "Wall cabinets", "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves", "size": "18 × 30 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W2130", "category": "Wall cabinets", "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves", "size": "21 × 30 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W0936", "category": "Wall cabinets", "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves", "size": "9 × 36 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W1236", "category": "Wall cabinets", "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves", "size": "12 × 36 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W1536", "category": "Wall cabinets", "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves", "size": "15 × 36 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W1836", "category": "Wall cabinets", "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves", "size": "18 × 36 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W2136", "category": "Wall cabinets", "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves", "size": "21 × 36 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W0942", "category": "Wall cabinets", "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves", "size": "9 × 42 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W1242", "category": "Wall cabinets", "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves", "size": "12 × 42 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W1542", "category": "Wall cabinets", "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves", "size": "15 × 42 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W1842", "category": "Wall cabinets", "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves", "size": "18 × 42 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W2142", "category": "Wall cabinets", "group": "Wall cabinet - 1 door, 30”- 36” with 2 shelves, 42” high with 3 shelves", "size": "21 × 42 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W2430", "category": "Wall cabinets", "group": "Wall cabinets - 2 door, 2 shelves", "size": "24 × 30 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W2730", "category": "Wall cabinets", "group": "Wall cabinets - 2 door, 2 shelves", "size": "27 × 30 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W3030", "category": "Wall cabinets", "group": "Wall cabinets - 2 door, 2 shelves", "size": "30 × 30 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W3330", "category": "Wall cabinets", "group": "Wall cabinets - 2 door, 2 shelves", "size": "33 × 30 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W3630", "category": "Wall cabinets", "group": "Wall cabinets - 2 door, 2 shelves", "size": "36 × 30 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W2436", "category": "Wall cabinets", "group": "Wall cabinets - 2 door, 2 shelves", "size": "24 × 36 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W2736", "category": "Wall cabinets", "group": "Wall cabinets - 2 door, 2 shelves", "size": "27 × 36 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W3036", "category": "Wall cabinets", "group": "Wall cabinets - 2 door, 2 shelves", "size": "30 × 36 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W3336", "category": "Wall cabinets", "group": "Wall cabinets - 2 door, 2 shelves", "size": "33 × 36 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W3636", "category": "Wall cabinets", "group": "Wall cabinets - 2 door, 2 shelves", "size": "36 × 36 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W2442", "category": "Wall cabinets", "group": "Wall cabinets - 2 door, 3 shelves", "size": "24 × 42 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W2742", "category": "Wall cabinets", "group": "Wall cabinets - 2 door, 3 shelves", "size": "27 × 42 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W3042", "category": "Wall cabinets", "group": "Wall cabinets - 2 door, 3 shelves", "size": "30 × 42 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W3342", "category": "Wall cabinets", "group": "Wall cabinets - 2 door, 3 shelves", "size": "33 × 42 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W3642", "category": "Wall cabinets", "group": "Wall cabinets - 2 door, 3 shelves", "size": "36 × 42 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WDC2412", "category": "Wall cabinets", "group": "Wall diagonal corner stacker cabinet", "size": "24 × 12 × 12", "styles": ["DS"]},
+  {"sku": "WDC2418", "category": "Wall cabinets", "group": "Wall diagonal corner stacker cabinet", "size": "24 × 18 × 12", "styles": ["DS", "SO", "SG"]},
+  {"sku": "WDC2430", "category": "Wall cabinets", "group": "Wall diagonal corner cabinet - 1 door, 2 shelf", "size": "24 × 30 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WDC2436", "category": "Wall cabinets", "group": "Wall diagonal corner cabinet - 1 door, 2 shelf", "size": "24 × 36 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WDC273615", "category": "Wall cabinets", "group": "Wall diagonal corner cabinet - 1 door, 2 shelf", "size": "27 × 36 × 15", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL"]},
+  {"sku": "WDC2442", "category": "Wall cabinets", "group": "Wall diagonal corner cabinet - 1 door, 3 shelf", "size": "24 × 42 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WDC274215", "category": "Wall cabinets", "group": "Wall diagonal corner cabinet - 1 door, 3 shelf", "size": "27 × 42 × 15", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL"]},
+  {"sku": "WLS2430", "category": "Wall cabinets", "group": "Easy reach corner wall cabinet - folding doors", "size": "24 × 30 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL"]},
+  {"sku": "WLS2436", "category": "Wall cabinets", "group": "Easy reach corner wall cabinet - folding doors", "size": "24 × 36 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL"]},
+  {"sku": "WLS2442", "category": "Wall cabinets", "group": "Easy reach corner wall cabinet - folding doors", "size": "24 × 42 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL"]},
+  {"sku": "WEC1230", "category": "Wall cabinets", "group": "Wall end cabinet 2 door, 30”- 36” with 2 shelves, 42” high with 3 shelves", "size": "12 × 30 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL"]},
+  {"sku": "WEC1236", "category": "Wall cabinets", "group": "Wall end cabinet 2 door, 30”- 36” with 2 shelves, 42” high with 3 shelves", "size": "12 × 36 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL"]},
+  {"sku": "WEC1242", "category": "Wall cabinets", "group": "Wall end cabinet 2 door, 30”- 36” with 2 shelves, 42” high with 3 shelves", "size": "12 × 42 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL"]},
+  {"sku": "W1212", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 1 door", "size": "12 × 12 × 12", "styles": ["DS"]},
+  {"sku": "W1512", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 1 door", "size": "15 × 12 × 12", "styles": ["DS"]},
+  {"sku": "W1812", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 1 door", "size": "18 × 12 × 12", "styles": ["DS"]},
+  {"sku": "W2112", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 1 door", "size": "21 × 12 × 12", "styles": ["DS"]},
+  {"sku": "W1218", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 1 door", "size": "12 × 18 × 12", "styles": ["DS", "SO", "SG"]},
+  {"sku": "W1518", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 1 door", "size": "15 × 18 × 12", "styles": ["DS", "SO", "SG"]},
+  {"sku": "W1818", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 1 door", "size": "18 × 18 × 12", "styles": ["DS", "SO", "SG"]},
+  {"sku": "W2118", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 1 door", "size": "21 × 18 × 12", "styles": ["DS", "SO", "SG"]},
+  {"sku": "W2412", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "24 × 12 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W2712", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "27 × 12 × 12", "styles": ["DS"]},
+  {"sku": "W3012", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "30 × 12 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W3312", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "33 × 12 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W3612", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "36 × 12 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W3015", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "30 × 15 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W3315", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "33 × 15 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W3615", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "36 × 15 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W2418", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "24 × 18 × 12", "styles": ["DS", "SO", "SG"]},
+  {"sku": "W2718", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "27 × 18 × 12", "styles": ["DS", "SO", "SG"]},
+  {"sku": "W3018", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "30 × 18 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W3318", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "33 × 18 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W3618", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "36 × 18 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W3024", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "30 × 24 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W3324", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "33 × 24 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W3624", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "36 × 24 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W301224", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "30 × 12 × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W301824", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "30 × 18 × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W31.51224", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "31.5 × 12 × 24", "styles": ["DS"]},
+  {"sku": "W31.51824", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "31.5 × 18 × 24", "styles": ["DS", "SO", "SG"]},
+  {"sku": "W361224", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "36 × 12 × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W361524", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "36 × 15 × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL"]},
+  {"sku": "W361824", "category": "Wall cabinets", "group": "Wall bridge (stacker) cabinets - 2 door", "size": "36 × 18 × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W302424", "category": "Wall cabinets", "group": "Wall bridge cabinets - 2 door, 1 shelf", "size": "30 × 24 × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "W362424", "category": "Wall cabinets", "group": "Wall bridge cabinets - 2 door, 1 shelf", "size": "36 × 24 × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WP1884", "category": "Pantry & oven cabinets", "group": "Single door tall pantry -  6 shelves on 84”- 90”, 7 shelves on 96”", "size": "18 × 84 × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WP1890", "category": "Pantry & oven cabinets", "group": "Single door tall pantry -  6 shelves on 84”- 90”, 7 shelves on 96”", "size": "18 × 90 × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WP1896", "category": "Pantry & oven cabinets", "group": "Single door tall pantry -  6 shelves on 84”- 90”, 7 shelves on 96”", "size": "18 × 96 × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WP2484", "category": "Pantry & oven cabinets", "group": "Double door tall pantry -  6 shelves on 84”- 90”, 7 shelves on 96”", "size": "24 × 84 × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WP2490", "category": "Pantry & oven cabinets", "group": "Double door tall pantry -  6 shelves on 84”- 90”, 7 shelves on 96”", "size": "24 × 90 × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WP2496", "category": "Pantry & oven cabinets", "group": "Double door tall pantry -  6 shelves on 84”- 90”, 7 shelves on 96”", "size": "24 × 96 × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WP3084", "category": "Pantry & oven cabinets", "group": "Double door tall pantry -  6 shelves on 84”- 90”, 7 shelves on 96”", "size": "30 × 84 × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WP3090", "category": "Pantry & oven cabinets", "group": "Double door tall pantry -  6 shelves on 84”- 90”, 7 shelves on 96”", "size": "30 × 90 × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WP3096", "category": "Pantry & oven cabinets", "group": "Double door tall pantry -  6 shelves on 84”- 90”, 7 shelves on 96”", "size": "30 × 96 × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "OC31.584", "category": "Pantry & oven cabinets", "group": "Oven pantry - 3 drawer, 2 door", "size": "31 ½ × 84 × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "OC31.590", "category": "Pantry & oven cabinets", "group": "Oven pantry - 3 drawer, 2 door", "size": "31 ½ × 90 × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "OC31.596", "category": "Pantry & oven cabinets", "group": "Oven pantry - 3 drawer, 2 door", "size": "31 ½ × 96 × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "FA2421", "category": "Vanities", "group": "Vanities sink base - 1 dummy drawer face, 2 door", "size": "24 × 34 ½ × 21", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "FA3021", "category": "Vanities", "group": "Vanities sink base - 1 dummy drawer face, 2 door", "size": "30 × 34 ½ × 21", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "FA3021DR", "category": "Vanities", "group": "Vanities sink base - 2 drawer, 1 dummy drawer face", "size": "30 × 34 ½ × 21", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "FA3021DL", "category": "Vanities", "group": "Vanities sink base - 2 drawer, 1 dummy drawer face", "size": "30 × 34 ½ × 21", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "FA3621DL", "category": "Vanities", "group": "Vanities sink base - 2 door, 2 drawer, 1 dummy drawer face", "size": "36 × 34 ½ × 21", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "FA4221DL", "category": "Vanities", "group": "Vanities sink base - 2 door, 2 drawer, 1 dummy drawer face", "size": "42 × 34 ½ × 21", "styles": ["DS", "SG"]},
+  {"sku": "FA3621DR", "category": "Vanities", "group": "Vanities sink base - 2 door, 2 drawer, 1 dummy drawer face", "size": "36 × 34 ½ × 21", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "FA4221DR", "category": "Vanities", "group": "Vanities sink base - 2 door, 2 drawer, 1 dummy drawer face", "size": "42 × 34 ½ × 21", "styles": ["DS", "SG"]},
+  {"sku": "SVA12D", "category": "Vanities", "group": "Vanities drawer base - 3 drawer", "size": "12 × 34 ½ × 21", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "SVA15D", "category": "Vanities", "group": "Vanities drawer base - 3 drawer", "size": "15 × 34 ½ × 21", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "SVA18D", "category": "Vanities", "group": "Vanities drawer base - 3 drawer", "size": "18 × 34 ½ × 21", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "SVA24D", "category": "Vanities", "group": "Vanities drawer base - 3 drawer", "size": "24 × 34 ½ × 21", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "FD24", "category": "Vanities", "group": "Knee drawer - 1 drawer", "size": "24 × 7 ½ × 21", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "FD30", "category": "Vanities", "group": "Knee drawer - 1 drawer", "size": "30 × 7 ½ × 21", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "FA4821", "category": "Vanities", "group": "Vanities sink base - 2 door, 6 drawer, 1 dummy drawer face", "size": "48 × 34 ½ × 21", "styles": ["DS", "SG"]},
+  {"sku": "FA6021", "category": "Vanities", "group": "Vanities sink base - 2 door, 6 drawer, 1 dummy drawer face", "size": "60 × 34 ½ × 21", "styles": ["DS", "SG"]},
+  {"sku": "FA6021D", "category": "Vanities", "group": "Vanities sink base - 4 door, 3 drawer, 2 dummy drawer face", "size": "60 × 34 ½ × 21", "styles": ["DS", "SG"]},
+  {"sku": "WR3015", "category": "Wall cabinets", "group": "Wall wine rack", "size": "30 × 15 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WR3615", "category": "Wall cabinets", "group": "Wall wine rack", "size": "36 × 15 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "SGH3012", "category": "Wall cabinets", "group": "Wall glass rack", "size": "30 × 3 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "SGH3612", "category": "Wall cabinets", "group": "Wall glass rack", "size": "36 × 3 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WES0930", "category": "Wall cabinets", "group": "Wall end open shelf", "size": "9 × 30 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WES0936", "category": "Wall cabinets", "group": "Wall end open shelf", "size": "9 × 36 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WES0942", "category": "Wall cabinets", "group": "Wall end open shelf", "size": "9 × 42 × 12", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "ACM8", "category": "Trim, fillers & finishing pieces", "group": "Crown molding", "size": "2 ½ × 96", "styles": ["CT", "PE", "AL"]},
+  {"sku": "CCM8", "category": "Trim, fillers & finishing pieces", "group": "Classic crown molding", "size": "3 ¼ × 96", "styles": ["CT", "PE", "AL"]},
+  {"sku": "CM8", "category": "Trim, fillers & finishing pieces", "group": "Crown molding", "size": "3 ¼ × 96", "styles": ["SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "CM8-C", "category": "Trim, fillers & finishing pieces", "group": "Shaker cove crown molding", "size": "2 ½ × 96", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "CM8-C2", "category": "Trim, fillers & finishing pieces", "group": "Shaker cove crown molding", "size": "3 ½ × 96", "styles": ["DS", "SO"]},
+  {"sku": "CM8-S", "category": "Trim, fillers & finishing pieces", "group": "Shaker angled crown molding", "size": "3 × 96", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "BM8", "category": "Trim, fillers & finishing pieces", "group": "Base board molding", "size": "4 ½ × ¾ × 96", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "TK8", "category": "Trim, fillers & finishing pieces", "group": "Toe kick", "size": "4 ½ × ¼ × 96", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "QRM8", "category": "Trim, fillers & finishing pieces", "group": "Quarter round molding", "size": "¾ × ¾ × 96", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "BEM8", "category": "Trim, fillers & finishing pieces", "group": "Shaker beveled edge molding", "size": "2 ¼ × ¾ × 96", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "SM8", "category": "Trim, fillers & finishing pieces", "group": "Scribe molding", "size": "¾ × ¼ × 96", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "SM8-B", "category": "Trim, fillers & finishing pieces", "group": "Sm 8-b", "size": "¾ × ¼ × 96", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "TLR8-1", "category": "Trim, fillers & finishing pieces", "group": "Light rail molding", "size": "1 ½ × 2 × 96", "styles": ["CT", "PE", "AL"]},
+  {"sku": "TLR8-2", "category": "Trim, fillers & finishing pieces", "group": "Shaker light rail molding", "size": "1 ½ × 2 × 96", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "OCM8", "category": "Trim, fillers & finishing pieces", "group": "Outside corner molding", "size": "¾ × ¾ × 96", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "QM8WD", "category": "Trim, fillers & finishing pieces", "group": "Shaker inside corner molding", "size": "¾ × ¾ × 96", "styles": ["DS", "ES", "SO", "SG", "SM", "AB"]},
+  {"sku": "ICM8", "category": "Trim, fillers & finishing pieces", "group": "Decorative inside corner molding", "size": "¾ × ¾ × 96", "styles": ["CT", "PE", "AL"]},
+  {"sku": "ACM8-C", "category": "Trim, fillers & finishing pieces", "group": "Shaker cove crown molding", "size": "2 ½ × 96", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "ACM8-S", "category": "Trim, fillers & finishing pieces", "group": "Shaker angle crown molding", "size": "3 ¼ × 96", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "SQCR8", "category": "Trim, fillers & finishing pieces", "group": "Shaker square chair rail molding", "size": "1 ½ × ¾ × 96", "styles": ["DS", "ES", "SO", "SG", "SM", "AB"]},
+  {"sku": "CR8", "category": "Trim, fillers & finishing pieces", "group": "Chair rail molding", "size": "1 ½ × ¾ × 96", "styles": ["CT", "PE", "AL"]},
+  {"sku": "DMI8", "category": "Trim, fillers & finishing pieces", "group": "Dental molding insert", "size": "¾ × ½ × 96", "styles": ["CT", "PE", "AL"]},
+  {"sku": "RMI8", "category": "Trim, fillers & finishing pieces", "group": "Rope molding insert", "size": "¾ × ½ × 96", "styles": ["CT", "PE"]},
+  {"sku": "SBIM8", "category": "Trim, fillers & finishing pieces", "group": "Single bead insert molding", "size": "¾ × 11/32 × 96", "styles": ["CT", "PE", "AL"]},
+  {"sku": "TBIM8", "category": "Trim, fillers & finishing pieces", "group": "Triple bead insert molding", "size": "¾ × ¼ × 96", "styles": ["CT", "PE", "AL"]},
+  {"sku": "SIM8", "category": "Trim, fillers & finishing pieces", "group": "Shaker insert molding", "size": "3/4 × 11/32 × 96", "styles": ["DS", "ES", "SO", "SG", "SM", "AB"]},
+  {"sku": "MM8", "category": "Trim, fillers & finishing pieces", "group": "Mirror molding", "size": "2 × ¾ × 96", "styles": ["CT", "PE", "AL"]},
+  {"sku": "SMM8", "category": "Trim, fillers & finishing pieces", "group": "Shaker mirror molding", "size": "2 × ¾ × 96", "styles": ["DS", "ES", "SO", "SG", "SM", "AB"]},
+  {"sku": "OGM8", "category": "Trim, fillers & finishing pieces", "group": "Ogee molding", "size": "2 × ¾ × 96", "styles": ["CT", "PE", "AL"]},
+  {"sku": "PCVFF3", "category": "Trim, fillers & finishing pieces", "group": "Fluted filler", "size": "3 × ¾ × 96", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL"]},
+  {"sku": "FFE396", "category": "Trim, fillers & finishing pieces", "group": "Fluted beaded filler extension - reversible", "size": "5 × ¾ × 96", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL"]},
+  {"sku": "WF330", "category": "Trim, fillers & finishing pieces", "group": "Wall filler", "size": "3 × 30 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WF630", "category": "Trim, fillers & finishing pieces", "group": "Wall filler", "size": "6 × 30 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WF336", "category": "Trim, fillers & finishing pieces", "group": "Wall filler", "size": "3 × 36 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WF636", "category": "Trim, fillers & finishing pieces", "group": "Wall filler", "size": "6 × 36 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WF342", "category": "Trim, fillers & finishing pieces", "group": "Wall filler", "size": "3 × 42 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WF642", "category": "Trim, fillers & finishing pieces", "group": "Wall filler", "size": "6 × 42 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WF1.596", "category": "Trim, fillers & finishing pieces", "group": "Wall filler", "size": "1½ × 96 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WF396", "category": "Trim, fillers & finishing pieces", "group": "Wall filler", "size": "3 × 96 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WF696", "category": "Trim, fillers & finishing pieces", "group": "Wall filler", "size": "6 × 96 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "BF3", "category": "Trim, fillers & finishing pieces", "group": "Base filler", "size": "3 × 34½ × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "BF6", "category": "Trim, fillers & finishing pieces", "group": "Base filler", "size": "6 × 34½ × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "TP3-1", "category": "Trim, fillers & finishing pieces", "group": "Turn post", "size": "3 × 3 × 34 ½", "styles": ["CT", "PE"]},
+  {"sku": "TP3-2", "category": "Trim, fillers & finishing pieces", "group": "Turn post", "size": "3 × 3 × 34 ½", "styles": ["DS", "ES", "SO", "SG", "SM", "AB"]},
+  {"sku": "PS3", "category": "Trim, fillers & finishing pieces", "group": "Turn post", "size": "3 × 3 × 34 ½", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "PS4", "category": "Trim, fillers & finishing pieces", "group": "Turn post", "size": "4 × 4 × 34 ½", "styles": ["DS", "SO", "SG", "AB"]},
+  {"sku": "CP3", "category": "Trim, fillers & finishing pieces", "group": "Turn post", "size": "3 × 3 × 34 ½", "styles": ["PE", "AL"]},
+  {"sku": "CORBF", "category": "Trim, fillers & finishing pieces", "group": "Corbel", "size": "8 ½ × 34 ½ × 8", "styles": ["CT", "PE", "AL"]},
+  {"sku": "CORK30", "category": "Trim, fillers & finishing pieces", "group": "Corbel", "size": "8 ½ × 30 × 4 ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "CORBB-1", "category": "Trim, fillers & finishing pieces", "group": "Corbel", "size": "4 ½ × 10 × 5", "styles": ["CT", "PE", "AL"]},
+  {"sku": "CORBB-2", "category": "Trim, fillers & finishing pieces", "group": "Corbel", "size": "5 × 14 × 7", "styles": ["CT", "PE", "AL"]},
+  {"sku": "CORBEL-42", "category": "Trim, fillers & finishing pieces", "group": "Corbel", "size": "2¾ × 8¼ × 2¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "CORBEL-58", "category": "Trim, fillers & finishing pieces", "group": "Corbel", "size": "4 ½ × 12 ½ × 4 ½", "styles": ["CT", "PE", "AL"]},
+  {"sku": "CORBEL-42", "category": "Trim, fillers & finishing pieces", "group": "Corbel", "size": "2¾ × 8¼ × 2¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB"]},
+  {"sku": "ONLAY", "category": "Trim, fillers & finishing pieces", "group": "Onlay", "size": "21 × 4 × 3/8", "styles": ["CT", "PE", "AL"]},
+  {"sku": "ONLAY-B", "category": "Trim, fillers & finishing pieces", "group": "Onlay-b (sold by the pair - left and right)", "size": "10 ½ × 3¼ × 3/8", "styles": ["CT", "PE", "AL"]},
+  {"sku": "FB3", "category": "Trim, fillers & finishing pieces", "group": "Rosette", "size": "3 × 3 × 3/8", "styles": ["CT", "PE", "AL"]},
+  {"sku": "PB3", "category": "Trim, fillers & finishing pieces", "group": "Pyramid block", "size": "3 × 3 × 3/8", "styles": ["DS", "ES", "SO", "SG", "SM", "AB"]},
+  {"sku": "BLOCK", "category": "Trim, fillers & finishing pieces", "group": "Block", "size": "3 × 4 × 3/8", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL"]},
+  {"sku": "VAL36", "category": "Trim, fillers & finishing pieces", "group": "Arched valance", "size": "36 × 5 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL"]},
+  {"sku": "VAL42", "category": "Trim, fillers & finishing pieces", "group": "Arched valance", "size": "42 × 5 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL"]},
+  {"sku": "VAL48", "category": "Trim, fillers & finishing pieces", "group": "Arched valance", "size": "48 × 5 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL"]},
+  {"sku": "VAL60", "category": "Trim, fillers & finishing pieces", "group": "Arched valance", "size": "60 × 5 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL"]},
+  {"sku": "VAL3612", "category": "Trim, fillers & finishing pieces", "group": "Shaker raised panel door valance", "size": "36 × 12 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB"]},
+  {"sku": "VAL4212", "category": "Trim, fillers & finishing pieces", "group": "Shaker raised panel door valance", "size": "42 × 12 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB"]},
+  {"sku": "VAL4812", "category": "Trim, fillers & finishing pieces", "group": "Shaker raised panel door valance", "size": "48 × 12 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB"]},
+  {"sku": "VAL6012", "category": "Trim, fillers & finishing pieces", "group": "Shaker raised panel door valance", "size": "60 × 12 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB"]},
+  {"sku": "VAL3612", "category": "Trim, fillers & finishing pieces", "group": "Raised panel door valance", "size": "36 × 12 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "VAL4212", "category": "Trim, fillers & finishing pieces", "group": "Raised panel door valance", "size": "42 × 12 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "VAL4812", "category": "Trim, fillers & finishing pieces", "group": "Raised panel door valance", "size": "48 × 12 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "VAL6012", "category": "Trim, fillers & finishing pieces", "group": "Raised panel door valance", "size": "60 × 12 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "V30SH", "category": "Trim, fillers & finishing pieces", "group": "Shaker valance", "size": "30 × 5 ½ × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "V36SH", "category": "Trim, fillers & finishing pieces", "group": "Shaker valance", "size": "36 × 5 ½ × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "V42SH", "category": "Trim, fillers & finishing pieces", "group": "Shaker valance", "size": "42 × 5 ½ × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "V48SH", "category": "Trim, fillers & finishing pieces", "group": "Shaker valance", "size": "48 × 5 ½ × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "V60SH", "category": "Trim, fillers & finishing pieces", "group": "Shaker valance", "size": "60 × 5 ½ × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "V72SH", "category": "Trim, fillers & finishing pieces", "group": "Shaker valance", "size": "72 × 5 ½ × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB"]},
+  {"sku": "WBS18-2", "category": "Pull-outs & organizers", "group": "Waste basket pull out", "size": "14 ¼ × 17 ½ × 21", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WBS15-1", "category": "Pull-outs & organizers", "group": "Waste basket pull out", "size": "11 ¼ × 17 ½ × 21", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "TRASH CAN", "category": "Pull-outs & organizers", "group": "Waste basket pull out", "size": "14 3/8 × 17 1/8 × 10 ½", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "ROT15", "category": "Pull-outs & organizers", "group": "Roll out drawers", "size": "11 ¼ × 21 × 4", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "ROT18", "category": "Pull-outs & organizers", "group": "Roll out drawers", "size": "14 ¼ × 21 × 4", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "ROT21", "category": "Pull-outs & organizers", "group": "Roll out drawers", "size": "17 ¼ × 21 × 4", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "ROT24", "category": "Pull-outs & organizers", "group": "Roll out drawers", "size": "20 ¼ × 21 × 4", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "ROT27", "category": "Pull-outs & organizers", "group": "Roll out drawers", "size": "23 ¼ × 21 × 4", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "ROT30", "category": "Pull-outs & organizers", "group": "Roll out drawers", "size": "26 ¼ × 21 × 4", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "ROT33", "category": "Pull-outs & organizers", "group": "Roll out drawers", "size": "29 ¼ × 21 × 4", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "ROT36", "category": "Pull-outs & organizers", "group": "Roll out drawers", "size": "32 ¼ × 21 × 4", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "VROT24", "category": "Pull-outs & organizers", "group": "Roll out drawers", "size": "20 ¼ × 18 × 4", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "VROT30", "category": "Pull-outs & organizers", "group": "Roll out drawers", "size": "26 ¼ × 18 × 4", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "ROT18H", "category": "Pull-outs & organizers", "group": "High roll out drawers", "size": "14 ¼ × 21 × 7 ¼", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "ROT24H", "category": "Pull-outs & organizers", "group": "High roll out drawers", "size": "20 ¼ × 21 × 7 ¼", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "ROT30H", "category": "Pull-outs & organizers", "group": "High roll out drawers", "size": "26 ¼ × 21 × 7 ¼", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "POK24", "category": "Pull-outs & organizers", "group": "Pot & pan roll out kit for b24-b36", "size": "20 ¼ × 19 × 21", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "POK27", "category": "Pull-outs & organizers", "group": "Pot & pan roll out kit for b24-b36", "size": "23 ¼ × 19 × 21", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "POK30", "category": "Pull-outs & organizers", "group": "Pot & pan roll out kit for b24-b36", "size": "26 ¼ × 19 × 21", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "POK33", "category": "Pull-outs & organizers", "group": "Pot & pan roll out kit for b24-b36", "size": "29 ¼ × 19 × 21", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "POK36", "category": "Pull-outs & organizers", "group": "Pot & pan roll out kit for b24-b36", "size": "32 ¼ × 19 × 21", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "RHSO94221", "category": "Pull-outs & organizers", "group": "Hearth cabinet pull out", "size": "9 × 42 × 21", "styles": ["DS", "ES", "SO", "SG", "CT", "PE", "AL"]},
+  {"sku": "UD15", "category": "Pull-outs & organizers", "group": "Utensil drawer", "size": "11 ¼ × 21 × 4", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "UD18", "category": "Pull-outs & organizers", "group": "Utensil drawer", "size": "14 ¼ × 21 × 4", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "UD21", "category": "Pull-outs & organizers", "group": "Utensil drawer", "size": "17 ¼ × 21 × 4", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "UD24", "category": "Pull-outs & organizers", "group": "Utensil drawer", "size": "21 ¼ × 21 × 4", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "BLSTRAY", "category": "Pull-outs & organizers", "group": "Lazy susan trays for 33” & 36”", "size": "27 5/16", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WMC3018", "category": "Pull-outs & organizers", "group": "Microwave shelf", "size": "30 × 18 × 17 ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "RRP96", "category": "Appliance & finish panels", "group": "Fridge panel and dishwasher panels w/3” return", "size": "3 × 96 × 27", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "DWP", "category": "Appliance & finish panels", "group": "Fridge panel and dishwasher panels w/3” return", "size": "3 × 34 ½ × 24", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "BP3696", "category": "Appliance & finish panels", "group": "Skin panel (2 sides finished) and ¾” panel (2 sides and 4 edges finished)", "size": "36 × 96 × ¼", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "BP4896", "category": "Appliance & finish panels", "group": "Skin panel (2 sides finished) and ¾” panel (2 sides and 4 edges finished)", "size": "48 × 96 × ¼", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "FP2496", "category": "Appliance & finish panels", "group": "Skin panel (2 sides finished) and ¾” panel (2 sides and 4 edges finished)", "size": "24 × 96 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "FP3696", "category": "Appliance & finish panels", "group": "Skin panel (2 sides finished) and ¾” panel (2 sides and 4 edges finished)", "size": "36 × 96 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "FP4896", "category": "Appliance & finish panels", "group": "Skin panel (2 sides finished) and ¾” panel (2 sides and 4 edges finished)", "size": "48 × 96 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "WM1230", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "12 × 30 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM1530", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "15 × 30 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM1830", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "18 × 30 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM2130", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "21 × 30 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM1236", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "12 × 36 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM1536", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "15 × 36 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM1836", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "18 × 36 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM2136", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "21 × 36 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM1242", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "12 × 42 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM1542", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "15 × 42 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM1842", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "18 × 42 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM2142", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "21 × 42 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM2430", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "24 × 30 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM2730", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "27 × 30 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM3030", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "30 × 30 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM3330", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "33 × 30 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM3630", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "36 × 30 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM2436", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "26 × 36 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM2736", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "27 × 36 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM3036", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "30 × 36 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM3336", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "33 × 36 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM3636", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "36 × 36 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM2442", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "24 × 42 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM2742", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "27 × 42 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM3042", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "30 × 42 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM3342", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "33 × 42 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM3642", "category": "Glass & replacement doors", "group": "Mullion glass doors", "size": "34 × 42 × ¾", "styles": ["CT", "PE", "AL"]},
+  {"sku": "WM1212", "category": "Glass & replacement doors", "group": "Open-frame glass doors", "size": "12 × 12 × ¾", "styles": ["DS"]},
+  {"sku": "WM1512", "category": "Glass & replacement doors", "group": "Open-frame glass doors", "size": "15 × 12 × ¾", "styles": ["DS"]},
+  {"sku": "WM1812", "category": "Glass & replacement doors", "group": "Open-frame glass doors", "size": "18 × 12 × ¾", "styles": ["DS"]},
+  {"sku": "WM2112", "category": "Glass & replacement doors", "group": "Open-frame glass doors", "size": "21 × 12 × ¾", "styles": ["DS"]},
+  {"sku": "WM1218", "category": "Glass & replacement doors", "group": "Open-frame glass doors", "size": "12 × 18 × ¾", "styles": ["DS", "SO", "SG"]},
+  {"sku": "WM1518", "category": "Glass & replacement doors", "group": "Open-frame glass doors", "size": "15 × 18 × ¾", "styles": ["DS", "SO", "SG"]},
+  {"sku": "WM1818", "category": "Glass & replacement doors", "group": "Open-frame glass doors", "size": "21 × 18 × ¾", "styles": ["DS", "SO", "SG"]},
+  {"sku": "WM2118", "category": "Glass & replacement doors", "group": "Open-frame glass doors", "size": "18 × 18 × ¾", "styles": ["DS", "SO", "SG"]},
+  {"sku": "WM1230", "category": "Glass & replacement doors", "group": "Open-frame glass doors", "size": "12 × 30 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "WM1530", "category": "Glass & replacement doors", "group": "Open-frame glass doors", "size": "15 × 30 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "WM1830", "category": "Glass & replacement doors", "group": "Open-frame glass doors", "size": "18 × 30 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "WM2130", "category": "Glass & replacement doors", "group": "Open-frame glass doors", "size": "21 × 30 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB"]},
+  {"sku": "WM1236", "category": "Glass & replacement doors", "group": "Open-frame glass doors", "size": "12 × 36 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "WM1536", "category": "Glass & replacement doors", "group": "Open-frame glass doors", "size": "15 × 36 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "WM1836", "category": "Glass & replacement doors", "group": "Open-frame glass doors", "size": "18 × 36 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "WM2136", "category": "Glass & replacement doors", "group": "Open-frame glass doors", "size": "21 × 36 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB"]},
+  {"sku": "WM1242", "category": "Glass & replacement doors", "group": "Open-frame glass doors", "size": "12 × 42 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "WM1542", "category": "Glass & replacement doors", "group": "Open-frame glass doors", "size": "15 × 42 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "WM1842", "category": "Glass & replacement doors", "group": "Open-frame glass doors", "size": "18 × 42 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "WM2142", "category": "Glass & replacement doors", "group": "Open-frame glass doors", "size": "21 × 42 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB"]},
+  {"sku": "WM2412", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "24 × 12 × ¾", "styles": ["DS"]},
+  {"sku": "WM2712", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "27 × 12 × ¾", "styles": ["DS"]},
+  {"sku": "WM3012", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "30 × 12 × ¾", "styles": ["DS"]},
+  {"sku": "WM3312", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "33 × 12 × ¾", "styles": ["DS"]},
+  {"sku": "WM3612", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "36 × 12 × ¾", "styles": ["DS"]},
+  {"sku": "WM2418", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "24 × 18 × ¾", "styles": ["DS", "SO", "SG"]},
+  {"sku": "WM2718", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "27 × 18 × ¾", "styles": ["DS", "SO", "SG"]},
+  {"sku": "WM3018", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "30 × 18 × ¾", "styles": ["DS", "SO", "SG"]},
+  {"sku": "WM3318", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "33 × 18 × ¾", "styles": ["DS", "SO", "SG"]},
+  {"sku": "WM3618", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "36 × 18 × ¾", "styles": ["DS", "SO", "SG"]},
+  {"sku": "WM2430", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "24 × 30 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "WM2730", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "27 × 30 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB"]},
+  {"sku": "WM3030", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "30 × 30 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "WM3330", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "33 × 30 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB"]},
+  {"sku": "WM3630", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "36 × 30 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "WM2436", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "24 × 36 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "WM2736", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "27 × 36 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB"]},
+  {"sku": "WM3036", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "30 × 36 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "WM3336", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "33 × 36 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB"]},
+  {"sku": "WM3636", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "36 × 36 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "WM2442", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "24 × 42 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "WM2742", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "27 × 42 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB"]},
+  {"sku": "WM3042", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "30 × 42 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "WM3342", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "33 × 42 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB"]},
+  {"sku": "WM3642", "category": "Glass & replacement doors", "group": "Open-frame glass doors (pairs)", "size": "36 × 42 × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "TS"]},
+  {"sku": "D1249", "category": "Glass & replacement doors", "group": "Tall cabinet dummy doors", "size": "12 × 49 ¼ × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "D2130", "category": "Glass & replacement doors", "group": "Base cabinet dummy doors", "size": "21 × 29½ × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "BDD24", "category": "Glass & replacement doors", "group": "Base cabinet dummy doors", "size": "24 × 29¼ × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "D1212", "category": "Glass & replacement doors", "group": "Wall cabinet dummy doors", "size": "12 × 11½ × ¾", "styles": ["DS"]},
+  {"sku": "D2412", "category": "Glass & replacement doors", "group": "Wall cabinet dummy doors", "size": "12 × 11½ × ¾ (Qty 2)", "styles": ["DS"]},
+  {"sku": "D1218", "category": "Glass & replacement doors", "group": "Wall cabinet dummy doors", "size": "12 × 17½ × ¾", "styles": ["DS", "SO", "SG"]},
+  {"sku": "D2418", "category": "Glass & replacement doors", "group": "Wall cabinet dummy doors", "size": "12 × 17½ × ¾ (Qty 2)", "styles": ["DS", "SO", "SG"]},
+  {"sku": "D1230", "category": "Glass & replacement doors", "group": "Wall cabinet dummy doors", "size": "12 × 29½ × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "D1530", "category": "Glass & replacement doors", "group": "Wall cabinet dummy doors", "size": "15 × 29½ × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "D1830", "category": "Glass & replacement doors", "group": "Wall cabinet dummy doors", "size": "18 × 29½ × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "D1236", "category": "Glass & replacement doors", "group": "Wall cabinet dummy doors", "size": "12 × 35½ × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "D1536", "category": "Glass & replacement doors", "group": "Wall cabinet dummy doors", "size": "15 × 35½ × ¾", "styles": ["DS", "SO"]},
+  {"sku": "D1836", "category": "Glass & replacement doors", "group": "Wall cabinet dummy doors", "size": "18 × 35½ × ¾", "styles": ["DS", "SO"]},
+  {"sku": "D1242", "category": "Glass & replacement doors", "group": "Wall cabinet dummy doors", "size": "12 × 41½ × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]},
+  {"sku": "SAMPLE DOOR", "category": "Glass & replacement doors", "group": "Wall cabinet dummy doors", "size": "12 × 14½ × ¾", "styles": ["DS", "ES", "SO", "SG", "SM", "AB", "CT", "PE", "AL", "TS"]}
 ];
