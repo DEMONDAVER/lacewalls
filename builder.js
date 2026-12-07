@@ -1,7 +1,9 @@
 const field = id => document.getElementById(id);
-const finish = field('finish'), family = field('family'), model = field('model');
-const names = Object.fromEntries([...finish.options].map(o => [o.value, o.text]));
-const byFinish = new Map([...finish.options].map(({value}) => [
+const family = field('family'), model = field('model');
+const doorChoices = [...document.querySelectorAll('input[name="finish"]')];
+const selectedFinish = () => doorChoices.find(door => door.checked).value;
+const names = Object.fromEntries(doorChoices.map(door => [door.value, door.dataset.name]));
+const byFinish = new Map(doorChoices.map(({value}) => [
   value, new Map(cabinets.filter(c => c.styles.includes(value)).map(c => [c.sku, c]))
 ]));
 const catalogFor = code => byFinish.get(code);
@@ -18,14 +20,12 @@ function save() {
   try { localStorage.setItem(key, JSON.stringify({lines, notes:field('notes').value})); } catch {}
 }
 function renderModels() {
-  const matches = [...catalogFor(finish.value).values()].filter(c => c.category === family.value);
+  const matches = [...catalogFor(selectedFinish()).values()].filter(c => c.category === family.value);
   model.replaceChildren(...matches.map(c => new Option(c.sku + ' · ' + c.size + ' · ' + c.group, c.sku)));
 }
 function renderFamilies() {
-  const groups = new Set([...catalogFor(finish.value).values()].map(c => c.category));
+  const groups = new Set([...catalogFor(selectedFinish()).values()].map(c => c.category));
   family.replaceChildren(...[...groups].map(g => new Option(g, g)));
-  field('sample').src = 'images/doors/' + finish.value + '.webp';
-  field('sample').alt = names[finish.value] + ' door sample';
   renderModels();
 }
 function describe(l) {
@@ -55,16 +55,17 @@ function draw() {
   }
   field('actions').hidden = lines.length === 0;
 }
-finish.onchange = renderFamilies;
+for (const door of doorChoices) door.addEventListener('change', renderFamilies);
 family.onchange = renderModels;
 field('notes').oninput = save;
 field('picker').onsubmit = e => {
   e.preventDefault();
   const qty = field('qty').valueAsNumber;
-  const existing = lines.find(l => l.sku === model.value && l.code === finish.value);
+  const code = selectedFinish();
+  const existing = lines.find(l => l.sku === model.value && l.code === code);
   if (existing && existing.qty + qty > 999) { field('status').textContent = 'Maximum quantity per model and finish is 999.'; return; }
   if (existing) existing.qty += qty;
-  else lines.push({sku:model.value,code:finish.value,qty});
+  else lines.push({sku:model.value,code,qty});
   save(); draw(); field('status').textContent = model.value + ' added to your list.';
 };
 function listText() {
