@@ -288,3 +288,120 @@ footer { background: var(--paper); color: var(--ink); border-color: var(--rule);
   .home-about { grid-template-columns: 1fr; }
   .page-index .hero h1 { font-size: clamp(2.65rem, 10vw, 4.9rem); }
 }
+
+
+.page-index .home-services .details {
+  grid-template-columns: 1.45fr 1fr 1fr;
+}
+
+.service-link {
+  display: inline-block;
+  margin-top: .7rem;
+  color: var(--accent);
+  text-underline-offset: .2rem;
+}
+
+.home-about {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.hero.editorial-hero {
+  display: block;
+}
+
+.editorial-hero .feature {
+  margin-block: 1.8rem;
+}
+
+.editorial-hero .feature img {
+  max-height: 590px;
+  aspect-ratio: 16 / 8;
+}
+
+.editorial-hero .page-subhead {
+  font-size: clamp(1.15rem, 2.5vw, 1.8rem);
+}
+
+.editorial-intro p {
+  max-width: 75ch;
+}
+
+.story-image,
+.bathroom-stories img,
+.tile-process img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+.tile-experience {
+  font-weight: 600;
+}
+
+.roomy-gallery > div,
+.project-photo-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.5rem, 4vw, 4rem);
+}
+
+.roomy-gallery figure img {
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #f8f7f4;
+}
+
+.roomy-gallery figcaption {
+  max-width: none;
+}
+
+.page-invitation {
+  margin: 2rem 0 3.5rem;
+}
+
+.door strong {
+  font-size: 1.22rem;
+}
+
+.door .door-code {
+  color: #63615d;
+  font-size: .82rem;
+}
+
+.door .door-finish {
+  color: var(--ink);
+}
+
+.hero .contact-location {
+  color: var(--accent);
+}
+
+.planner button:disabled {
+  opacity: .48;
+  cursor: default;
+}
+
+.photo-viewer {
+  width: min(92vw, 1060px);
+  max-height: 90vh;
+  overflow: auto;
+}
+
+.photo-viewer img {
+  display: block;
+  max-height: 68vh;
+  width: 100%;
+  object-fit: contain;
+}
+
+@media (max-width: 750px) {
+  .page-index .home-services .details,
+  .roomy-gallery > div,
+  .project-photo-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .editorial-hero .feature img {
+    aspect-ratio: 4 / 3;
+  }
+}
