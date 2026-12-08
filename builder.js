@@ -53,7 +53,7 @@ function draw() {
     remove.onclick = () => { lines = lines.filter(l => l !== item); save(); draw(); field('status').textContent = 'Cabinet removed.'; };
     row.append(description,count,remove); box.append(row);
   }
-  field('actions').hidden = lines.length === 0;
+  for (const id of ['email', 'text', 'download']) field(id).disabled = lines.length === 0;
 }
 for (const door of doorChoices) door.addEventListener('change', renderFamilies);
 family.onchange = renderModels;
@@ -72,12 +72,23 @@ function listText() {
   return ['Lace Walls by David | Cabinet quote request','Catalog dimensions in inches (width × height × depth where available)','',...lines.map(describe),'',field('notes').value].join('\n');
 }
 field('email').onclick = () => {
-  const url = 'mailto:Lacewallsbydavid@gmail.com?subject=Kitchen%20cabinet%20quote%20request&body=' + encodeURIComponent(listText());
+  const url = 'mailto:lacewallsbydavid@gmail.com?subject=Kitchen%20cabinet%20quote%20request&body=' + encodeURIComponent(listText());
   if (url.length > 1900) {
     field('download').click();
     field('status').textContent = 'Attach the downloaded cabinet list to the email draft.';
-    location.href = 'mailto:Lacewallsbydavid@gmail.com?subject=Kitchen%20cabinet%20quote%20request&body=Please%20quote%20the%20attached%20cabinet%20list.';
+    location.href = 'mailto:lacewallsbydavid@gmail.com?subject=Kitchen%20cabinet%20quote%20request&body=Please%20quote%20the%20attached%20cabinet%20list.';
   } else location.href = url;
+};
+field('text').onclick = () => {
+  const body = encodeURIComponent(listText());
+  const separator = /iPad|iPhone|iPod/.test(navigator.userAgent) ? '&' : '?';
+  if (body.length > 1500) {
+    field('download').click();
+    field('status').textContent = 'Attach the downloaded cabinet list to your text.';
+    location.href = 'sms:+19546510842' + separator + 'body=Please%20quote%20the%20attached%20cabinet%20list.';
+  } else {
+    location.href = 'sms:+19546510842' + separator + 'body=' + body;
+  }
 };
 field('download').onclick = () => {
   const url = URL.createObjectURL(new Blob([listText()],{type:'text/plain;charset=utf-8'}));
