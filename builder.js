@@ -18,6 +18,19 @@ try {
 } catch {}
 function save() {
   try { localStorage.setItem(key, JSON.stringify({lines, notes:field('notes').value})); } catch {}
+  syncList();
+}
+function syncList() {
+  if (!window.LaceList) return;
+  const wanted = new Set(lines.map(l => 'cabinet-' + l.code + '-' + l.sku));
+  for (const item of window.LaceList.load()) {
+    if (item.id.startsWith('cabinet-') && !wanted.has(item.id)) window.LaceList.setQty(item.id, item.name, item.detail, 0);
+  }
+  for (const l of lines) {
+    const c = catalogFor(l.code).get(l.sku);
+    window.LaceList.setQty('cabinet-' + l.code + '-' + l.sku,
+      names[l.code] + ' cabinet ' + c.sku, c.group + ', ' + c.size + ' in.', l.qty);
+  }
 }
 function renderModels() {
   const matches = [...catalogFor(selectedFinish()).values()].filter(c => c.category === family.value);

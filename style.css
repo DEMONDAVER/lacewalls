@@ -405,3 +405,11 @@ footer { background: var(--paper); color: var(--ink); border-color: var(--rule);
     aspect-ratio: 4 / 3;
   }
 }
+
+.add-btn{background:var(--ink,#102640);color:white;border:1px solid var(--ink,#102640);font:inherit;font-size:.9rem;padding:.5rem .9rem;margin-top:.7rem;cursor:pointer;justify-self:start}
+.add-btn:hover,.add-btn:focus-visible{outline:2px solid var(--accent,#997333);outline-offset:2px}
+.add-btn:disabled{opacity:.65;cursor:default}
+.list-line{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}
+.list-line p{flex:1;min-width:220px}
+.planner input[type="text"],.planner input[type="tel"],.planner input[type="email"]{width:100%;background:white;color:#102640;border:1px solid #929da6}
+@media print{header,footer,#list-form button{display:none}}
