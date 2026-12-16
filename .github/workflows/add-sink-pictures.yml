@@ -1,0 +1,59 @@
+name: Add sink pictures
+on:
+  push:
+    paths:
+      - '.github/workflows/add-sink-pictures.yml'
+permissions:
+  contents: write
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download sink photos and update products page
+        run: |
+          mkdir -p images/sinks
+          base=https://d34bb6o7d5hjsx.cloudfront.net/media/catalog/product
+          curl -fsSL "$base/r/a/ra-fc2418ws.jpg" -o images/sinks/fireclay-farmhouse-30.jpg
+          curl -fsSL "$base/r/a/ra-fc3318ws.jpg" -o images/sinks/fireclay-farmhouse-33.jpg
+          curl -fsSL "$base/r/a/ra-hd3219r10s_1.png" -o images/sinks/single-handmade-32-16-gauge.png
+          curl -fsSL "$base/r/a/ra-h2318r10s.jpg" -o images/sinks/handmade-undermount-23.jpg
+          curl -fsSL "$base/r/a/ra-h2318r10s_1.jpg" -o images/sinks/handmade-undermount-27.jpg
+          curl -fsSL "$base/r/a/ra-hd3219r10s_1_1.png" -o images/sinks/handmade-undermount-30.png
+          curl -fsSL "$base/r/3/r3218-r10d.png" -o images/sinks/double-handmade-50-50-32.png
+          curl -fsSL "$base/h/a/handmade-sink_6.jpg" -o images/sinks/single-handmade-square-corners-32.jpg
+          curl -fsSL "$base/r/a/ra-hd3219r10s_1_1.png" -o images/sinks/handmade-undermount-32.png
+          curl -fsSL "$base/w/s/ws3018-1.jpg" -o images/sinks/workstation-30.jpg
+          curl -fsSL "$base/w/s/ws3018-4_1.jpg" -o images/sinks/workstation-32.jpg
+          curl -fsSL "$base/r/a/ra-3221l_thumb.jpg" -o images/sinks/double-undermount-60-40-32.jpg
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path('products.html')
+          s = p.read_text()
+          reps = [
+          ('src="images/products/farmhouse-30.jpg"', 'src="images/sinks/fireclay-farmhouse-30.jpg"'),
+          ('src="images/products/farmhouse-33.jpg"', 'src="images/sinks/fireclay-farmhouse-33.jpg"'),
+          ('src="images/products/workstation-sink.jpg"', 'src="images/sinks/workstation-32.jpg"'),
+          ('<div class="door"><strong>Single handmade sink 32', '<div class="door"><img loading="lazy" src="images/sinks/single-handmade-32-16-gauge.png" alt="Single handmade sink 32"><strong>Single handmade sink 32'),
+          ('<div class="door"><strong>Handmade undermount sink 23', '<div class="door"><img loading="lazy" src="images/sinks/handmade-undermount-23.jpg" alt="Handmade undermount sink 23"><strong>Handmade undermount sink 23'),
+          ('<div class="door"><strong>Handmade undermount sink 27', '<div class="door"><img loading="lazy" src="images/sinks/handmade-undermount-27.jpg" alt="Handmade undermount sink 27"><strong>Handmade undermount sink 27'),
+          ('<div class="door"><strong>Handmade undermount sink 30', '<div class="door"><img loading="lazy" src="images/sinks/handmade-undermount-30.png" alt="Handmade undermount sink 30"><strong>Handmade undermount sink 30'),
+          ('<div class="door"><strong>Single handmade undermount sink 32', '<div class="door"><img loading="lazy" src="images/sinks/single-handmade-square-corners-32.jpg" alt="Single handmade undermount sink 32, square corners"><strong>Single handmade undermount sink 32'),
+          ('<div class="door"><strong>Handmade undermount sink 32', '<div class="door"><img loading="lazy" src="images/sinks/handmade-undermount-32.png" alt="Handmade undermount sink 32"><strong>Handmade undermount sink 32'),
+          ('<div class="door"><strong>Double handmade sink 50/50', '<div class="door"><img loading="lazy" src="images/sinks/double-handmade-50-50-32.png" alt="Double handmade sink 50/50, 32"><strong>Double handmade sink 50/50'),
+          ('<div class="door"><strong>Double undermount sink 60/40', '<div class="door"><img loading="lazy" src="images/sinks/double-undermount-60-40-32.jpg" alt="Double undermount sink 60/40, 32"><strong>Double undermount sink 60/40'),
+          ('<div class="door"><strong>Handmade workstation sink 30', '<div class="door"><img loading="lazy" src="images/sinks/workstation-30.jpg" alt="Handmade workstation sink 30"><strong>Handmade workstation sink 30'),
+          ]
+          for old, new in reps:
+              assert s.count(old) == 1, (old, s.count(old))
+              s = s.replace(old, new)
+          p.write_text(s)
+          PY
+          rm .github/workflows/add-sink-pictures.yml
+      - name: Commit sink photos
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A -- products.html images/sinks .github/workflows/add-sink-pictures.yml
+          git commit -m "Add kitchen sink photos"
+          git push
